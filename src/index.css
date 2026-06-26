@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: "Inter", sans-serif;
+    background: #0a0a0c;
+    color: #f0f0f4;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .glow-red {
+    box-shadow: 0 0 20px rgba(229, 23, 63, 0.4);
+  }
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(123, 47, 255, 0.4);
+  }
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(245, 200, 66, 0.3);
+  }
+  .text-gradient {
+    background: linear-gradient(90deg, #e5173f, #7b2fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .border-gradient {
+    border-image: linear-gradient(90deg, #e5173f, #7b2fff) 1;
+  }
+  .section-pad {
+    @apply px-4 py-10 md:px-10 md:py-14;
+  }
+}
